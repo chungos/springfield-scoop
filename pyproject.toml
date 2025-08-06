@@ -1,0 +1,7 @@
+[project]
+name = "springfield-scoop"
+version = "0.1.0"
+description = "Experimental application to convert news headlines into Simpson's characters"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
